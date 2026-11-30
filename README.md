@@ -18,9 +18,8 @@ Terms of use and disclaimer: see `DISCLAIMER.md`.
 
 ## AI Disclosure
 
-- Dynamic CG: generated with Seedream, then post-processed by hand.
-- Character sprites: provided by Stable Diffusion, then manually reviewed and retouched.
-- UI, engine work and script structure: written by a human.
+- Some assets were produced with AI assistance and then manually reviewed and retouched.
+- UI, engine work and script structure are written by a human.
 
 ## Links
 
