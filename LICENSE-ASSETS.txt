@@ -1,29 +1,27 @@
-第三方组件与素材许可清单（LICENSE-ASSETS）
-================================================
+Third-Party Components and Asset Licenses (LICENSE-ASSETS)
+============================================================
 
-本清单只列“非 CC0 或来源第三方”的组件；本作原创内容按 CC0 1.0 释出，见 LICENSE。
+Original code and original content of this project are licensed under the MIT License (see LICENSE).
+This file lists third-party components and their own licenses.
 
-1. Ren'Py 引擎
-   许可：MIT（部分组件 LGPL）
-   版本：8.5.3.26051504
-   条款：随包 renpy/LICENSE.txt
-   说明：引擎版权归 Ren'Py 作者与贡献者，不因本作 CC0 而改变。
+1. Ren'Py engine
+   License: MIT (some components LGPL). Copyright belongs to the Ren'Py authors and contributors.
+   Full terms ship with the engine distribution.
 
-2. FluffVN 工具链
-   许可：MIT（Copyright (c) 2026 CharlieWalter & FluffVN contributors）
-   说明：仅作构建与 UI 底座使用，未修改其许可条款。
+2. FluffVN engine layer / toolchain
+   License: MIT, Copyright (c) 2026 SukaKanger. Used as the shared UI and runtime base.
 
-3. 字体
-   按随包 game/fonts/ 内各字体自带许可文件执行；商用前须逐个复核授权范围。
+3. Fonts
+   Each font keeps its own license file. Review every font license before commercial distribution.
 
-4. 音乐
-   来源：UrbanBeats_Music_CC0（CC0 1.0）
-   逐曲槽位、来源路径、大小与 SHA256 见工程 qa/音乐授权台账_*.csv。
+4. Music
+   Source: a CC0 1.0 music library (the music itself stays CC0, that is its own license).
+   Per-track slot, source, size and SHA256 are recorded in the project's audio ledger.
 
-5. 立绘与背景
-   来源：本项目原创 / 生成流程产出，按 CC0 1.0 释出。
-   逐张清单见工程 qa/立绘台账_*.csv。
+5. Character sprites, backgrounds and CG
+   Produced for this project (AI-assisted generation with human selection and retouching);
+   covered by this project's MIT license for original content.
 
-6. 第三方商标与名称
-   文中出现的 Ren'Py、Python、GitHub、itch.io 等名称仅用于说明技术构成与发行渠道，
-   不代表任何隶属、赞助或背书关系。
+6. Trademarks
+   Ren'Py, Python, GitHub and itch.io are named only to describe the technical stack and
+   distribution channels. No affiliation, sponsorship or endorsement is implied.

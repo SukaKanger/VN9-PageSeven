@@ -1,54 +1,56 @@
-# 使用条款与免责声明（遗嘱第七页 / Page Seven）
+# Terms of Use and Disclaimer
 
-本作的法律措辞与 VN3《光蚀之处》十节免责声明同源，只替换许可口径。
+This document follows the same ten-section structure used across the FluffVN series.
 
-## 1. 引擎按现状提供
+## 1. Provided as-is
 
-本作运行于 Ren'Py 与 FluffVN 工具链之上，二者均按现状提供，不附带任何明示或默示担保，
-包括但不限于适销性、特定用途适用性、以及运行不中断、不出错的担保。责任限制范围按各组件
-原许可原文执行，不加码，也不额外豁免。
+This project runs on Ren'Py and the FluffVN engine layer. Both are provided as-is, without any
+express or implied warranty, including merchantability, fitness for a particular purpose, or
+uninterrupted and error-free operation. Liability limits follow each component's own license text.
 
-## 2. 作品的权利与责任归作者
+## 2. Rights and responsibility
 
-本作的原创代码、剧情、设定、界面文案与原创美术统一以 CC0 1.0 Universal 释出；
-Ren'Py 运行时、第三方字体、CC0 音乐等第三方组件保留各自原许可，逐项列于 LICENSE-ASSETS.txt。
+Original code and original content of this project are licensed under the MIT License; third-party
+components keep their own licenses, listed in `LICENSE-ASSETS.txt`.
 
-作品的合法性由作者负责：内容是否合规、是否需要分级、字体/音乐/图像这些第三方素材的授权，
-均需自行确认。工具只提供工具，不替作者审查素材来源。
+Content compliance, age rating and third-party asset licensing are the distributor's responsibility.
 
-## 3. 第三方组件
+## 3. Third-party components
 
-逐个组件的许可、链接方式、再分发义务以 LICENSE-ASSETS.txt 为准，本声明不重复列举。
+Per-component licenses, linking methods and redistribution obligations are governed by
+`LICENSE-ASSETS.txt` and are not repeated here.
 
-## 4. AI 生成素材
+## 4. AI-assisted assets
 
-若使用 AI 生成立绘、背景、配音、文本，模型服务的使用条款、生成物的可版权性与商用限制
-由使用者自行核实和承担；本项目不代管模型账号，不担保任何生成物的权利状态。
+Where AI-assisted generation is used for sprites, backgrounds, voice or text, the terms of the model
+service and the rights status of outputs must be verified by the user. This project does not manage
+model accounts and does not warrant the rights status of outputs.
 
-## 5. 平台与发行
+## 5. Platforms and distribution
 
-在 itch.io、Steam、各应用商店上架时，平台的合规要求、内容政策、账号状态、退款与结算责任
-都在发行方一侧。本项目不是任何人的代理方，也不为上架结果负责。
+Platform compliance, content policies, account status, refunds and settlement belong to the
+distributor. This project is not an agent of the distributor and is not responsible for outcomes.
 
-## 6. 数据与隐私
+## 6. Data and privacy
 
-本作默认离线工作，不含向第三方回传使用数据的遥测组件。联网动作仅为跳转外部链接（发行页、
-社区页）时由系统浏览器发起。
+This project works offline by default and contains no telemetry. Network access only occurs when the
+system browser opens an external link.
 
-## 7. 内容分级与未成年人
+## 7. Content rating
 
-本作内容中立，不预设题材倾向，也不替使用者判断适合的年龄层。须遵守所在地法律与发行平台的
-分级要求。本作全部登场角色均为成年角色。
+The content is neutral in subject matter and does not decide which age group it suits. Local law and
+platform rating requirements apply. All characters depicted are adults.
 
-## 8. 免责范围与边界
+## 8. Scope of liability
 
-因使用本作导致的存档丢失、工程损坏、构建失败、收益损失、账号处罚、第三方索赔，作者与贡献者
-不承担赔偿责任。但故意造成损害或存在重大过失的情形不在此豁免范围内。
+The authors are not liable for save loss, project damage, build failures, lost revenue, account
+penalties or third-party claims. Intentional harm or gross negligence is not covered.
 
-## 9. 争议与适用法
+## 9. Disputes and applicable law
 
-本声明默认适用使用者所在地法律。出现争议先协商解决；协商不成，按所在地法律规定的途径处理。
+The law of the user's location applies by default; disputes are first handled by negotiation, then
+through the procedures provided by that law.
 
-## 10. 修订
+## 10. Revisions
 
-本声明随版本推进而修订，版本号与发行记录同步。每次修订记录改动摘要，不做单向静默修改。
+This document is revised together with releases, each revision recording a change summary.
