@@ -16,6 +16,12 @@ CC0 music. Each item is listed in `LICENSE-ASSETS.txt`.
 
 Terms of use and disclaimer: see `DISCLAIMER.md`.
 
+## AI Disclosure
+
+- Dynamic CG: generated with Seedream, then post-processed by hand.
+- Character sprites: provided by Stable Diffusion, then manually reviewed and retouched.
+- UI, engine work and script structure: written by a human.
+
 ## Links
 
 - Creator hub: https://vlink.cc/sukakanger

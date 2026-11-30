@@ -22,8 +22,12 @@ Per-component licenses, linking methods and redistribution obligations are gover
 
 ## 4. AI-assisted assets
 
-Where AI-assisted generation is used for sprites, backgrounds, voice or text, the terms of the model
-service and the rights status of outputs must be verified by the user. This project does not manage
+Asset composition: dynamic CG is generated with Seedream and then post-processed by hand; character
+sprites are provided by Stable Diffusion, then manually reviewed and retouched. The UI, engine work and
+script structure are written by a human.
+
+Where AI-assisted generation is used for any other sprites, backgrounds, voice or text, the terms of the
+model service and the rights status of outputs must be verified by the user. This project does not manage
 model accounts and does not warrant the rights status of outputs.
 
 ## 5. Platforms and distribution
