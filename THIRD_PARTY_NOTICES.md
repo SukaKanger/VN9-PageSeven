@@ -45,11 +45,11 @@
 
 | 素材 | 作者/来源 | 授权 | 署名要求 |
 |---|---|---|---|
-| 教程背景音乐 ×4（moonlit_pad / night_rain / sea_jewels / midnight_waltz） | **FluffVN 本地程序化生成**（`tools/gen_ambient.py`） | **CC0 1.0**，无题材限制 | 无需署名；教程工程内 `assets/audio/CREDITS-MUSIC.md` 保留生成说明 |
-| 界面提示音 ×2（warn / ding） | **FluffVN 本地程序化生成**（`fluffvn_app/tools/gen_sounds.dart`，纯 Dart 写 WAV） | **CC0 1.0**，无外部采样 | 无需署名；生成脚本可复现 |
-| 角色立绘（Huck 五表情）与月夜背景 | **FluffVN 教程组**（开发者 ComfyUI 生成） | 随教程工程分发，供学习使用 | — |
+| 教程背景音乐 ×4（moonlit_pad / night_rain / sea_jewels / midnight_waltz） | **FluffVN 本地程序化生成**（`tools/gen_ambient.py`） | **MIT License**，Copyright (c) 2026 SukaKanger | 生成脚本可复现，不含外部采样 |
+| 界面提示音 ×2（warn / ding） | **FluffVN 本地程序化生成**（`fluffvn_app/tools/gen_sounds.dart`，纯 Dart 写 WAV） | **MIT License**，Copyright (c) 2026 SukaKanger | 生成脚本可复现，无外部采样 |
+| 角色立绘（Huck 五表情）与月夜背景 | **FluffVN 教程组**（开发者以 AI 辅助生成） | **MIT License**，Copyright (c) 2026 SukaKanger | 随教程工程分发，供学习使用 |
 
-> **合规判定（2026-11-22）**：原先带题材限制的 4 首第三方配乐已不再随包分发；教程工程改用本地加法合成的无缝循环 WAV（CC0）。
+> **合规判定（2026-11-22）**：原先带题材限制的 4 首第三方配乐已不再随包分发；教程工程改用本地加法合成的无缝循环 WAV（原创 MIT，SukaKanger）。
 > 生成脚本可复现，不含外部采样或云端服务。旧文件保留在源码目录作历史对照，但不进入 `pubspec.yaml` 资产清单与分发包。
 
 ## 4. 品牌资源
