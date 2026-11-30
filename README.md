@@ -25,4 +25,5 @@ Terms of use and disclaimer: see `DISCLAIMER.md`.
 
 - Creator hub: https://vlink.cc/sukakanger
 - Author: https://github.com/SukaKanger
-- itch.io page: to be filled after publication
+- itch.io page: https://sukakanger.itch.io/page-seven
+
