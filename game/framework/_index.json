@@ -1,0 +1,481 @@
+{
+ "fluffvn_schema": "FluffVN FrameworkIndex",
+ "schema_version": 1,
+ "framework_contract": 2,
+ "root": "framework",
+ "engine_rev": "e4d439f",
+ "entries": [
+  {
+   "path": "character/fv_bust.rpy",
+   "role": "character.fv_bust",
+   "module": "FluffVN bust / avatar composition (engine layer)",
+   "bytes": 1573,
+   "sha256": "ad60426773aa275d7751b6b1d3a697cdcfe1e352269d24929f9e0f7715404ce8",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "character/fv_character_manifest.rpy",
+   "role": "character.fv_character_manifest",
+   "module": "FluffVN character manifest - single source of truth (engine layer)",
+   "bytes": 8246,
+   "sha256": "9665869a38786e245a398079d3a71116cbbf74a30a985ccfec56ae464614e675",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "character/fv_stage_layout.rpy",
+   "role": "character.fv_stage_layout",
+   "module": "FluffVN seating engine (engine layer)",
+   "bytes": 3498,
+   "sha256": "d0df06e8ffd889fc7bcfa45c861ca220b25b54221e696cf3de49f5e2ade57a24",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "core/00_flavor.rpy",
+   "role": "core.flavor",
+   "module": "FluffVN shared UI · 作品配置桥（单一主题入口）",
+   "bytes": 3931,
+   "sha256": "167a828b8a4cbc42654b3c2885442c399477758271c93ec2b5b30ec70034fcb2",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "core/10_ui_adaptive.rpy",
+   "role": "core.adaptive",
+   "module": "画布/安全区/缩放适配",
+   "bytes": 36410,
+   "sha256": "d8d71093d00f1a32390695e0142993825a01c6bdb32933863a6b3dd1e9fbac3a",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "core/20_ui_tokens.rpy",
+   "role": "core.tokens",
+   "module": "11 主题令牌 + 作品覆盖钩子（唯一主题入口）",
+   "bytes": 1230,
+   "sha256": "bd7c90912cea1f2a904521008962d76e9de9c50427614d9ad21cfb44d1ccb42c",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "core/30_ui_text_policy.rpy",
+   "role": "core.text_policy",
+   "module": "逐字速度/打字音/字号档位策略",
+   "bytes": 1387,
+   "sha256": "752f8926e57713b021dc8ae9501a28fda7769197dde67aba11b290fa2dcf7a62",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "core/40_ui_state.rpy",
+   "role": "core.state",
+   "module": "进度/偏好/命名/字号状态",
+   "bytes": 9622,
+   "sha256": "fda16b9746a186106cf6b25f9e9d8bcb05a3a72c5563cec643cbd400ed0fa3d6",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "core/50_ui_version.rpy",
+   "role": "core.version",
+   "module": "版本号单一真值",
+   "bytes": 3599,
+   "sha256": "d44452de7a66a1ca02bfd1a16d3378966e9e08a7cdd3c24aba44d81530193f0c",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/fv_cg_seen.rpy",
+   "role": "modules.fv_cg_seen",
+   "module": "CG「实见即点亮」统一层 · D 集收口（2026-12-07）",
+   "bytes": 3269,
+   "sha256": "415187b3da5da6a250306b4be39e4cec7ff2ac779f7a07ec6b9843f16f6a2db0",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_about.rpy",
+   "role": "ui.about",
+   "module": "关于页",
+   "bytes": 11898,
+   "sha256": "73e361e1ff621c770ec4c4acd2a47bb15df1045246551619915b8c9e7028b549",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_ambience.rpy",
+   "role": "ui.ambience",
+   "module": "氛围/光影呼吸",
+   "bytes": 2848,
+   "sha256": "baa1f06b45b7c2483a28da526b31c1075937b4471154ee15756b5a043d84dae9",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_audio.rpy",
+   "role": "ui.audio",
+   "module": "音效/BGM 槽",
+   "bytes": 3037,
+   "sha256": "de27bca65257afaa1618e739f490fbb187be8debc7e66cf667d7e79bfbbd2d51",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_backgrounds.rpy",
+   "role": "ui.backgrounds",
+   "module": "背景 image 定义",
+   "bytes": 493,
+   "sha256": "bf0cc997333dbe12b599bdb110bbc8b8eca143f331dcf4857fcb961bfd49b624",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_bitmap_controls.rpy",
+   "role": "modules.ui_bitmap_controls",
+   "module": "FluffVN shared UI · 位图步进控件（设置页音量 / 文字速度 / 自动前进复用）",
+   "bytes": 5185,
+   "sha256": "945e6d4237955dd481f734671fb54810f2519981df92e2096b600465a9658422",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_camera.rpy",
+   "role": "ui.camera",
+   "module": "背景运镜",
+   "bytes": 1172,
+   "sha256": "278530b01b90fd51b47db599e1bc33aec591d65f45c574eef634cc96e62ab36d",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_cg.rpy",
+   "role": "ui.cg",
+   "module": "CG 层",
+   "bytes": 3157,
+   "sha256": "61418f282f585dfb726365f4c86fb5bcc3a05452447f4a71f4de87c9837829d0",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_cg_transition.rpy",
+   "role": "modules.ui_cg_transition",
+   "module": "FluffVN 共享 UI 层 · CG / 场景转场（VN4–VN10 复用，数据驱动）",
+   "bytes": 9532,
+   "sha256": "5317731e95ec06f62726e73dfb3f1251590bb19565a3efd2ad376701d63d4e1c",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_cg_viewer.rpy",
+   "role": "modules.ui_cg_viewer",
+   "module": "CG 全屏查看器（P0）。右上三钮：动态 / 静态 / 隐藏GUI；默认静态。",
+   "bytes": 3709,
+   "sha256": "dcfd1333cc594b394644918b33b4eff3a09d3852987154a1f848de91388135f7",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_chapters.rpy",
+   "role": "ui.chapters",
+   "module": "章节选择",
+   "bytes": 2842,
+   "sha256": "911325bfbb730942bcaec8e60326859dd0f96067ad873f1bea9b8d03c053a372",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_choice.rpy",
+   "role": "ui.choice",
+   "module": "选项屏动态排布",
+   "bytes": 4730,
+   "sha256": "b1dc886cecccb2c409b075ae58d2982ae127b9fe07dff50ba53838106bf967a5",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_disclaimer.rpy",
+   "role": "ui.disclaimer",
+   "module": "免责声明全文",
+   "bytes": 7646,
+   "sha256": "088aa84b986b37563da66f2dad174821bffaec147cb58132462891cd1be985ba",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_effects.rpy",
+   "role": "modules.ui_effects",
+   "module": "FluffVN 演出层 · 强调弹动变换（perf_20261209，VN4–VN10 复用）",
+   "bytes": 2488,
+   "sha256": "9a7080c114cfb35e40194c402ffa9e22952bd5a299c9dace8920589105e46584",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_fv_text_input_box.rpy",
+   "role": "modules.ui_fv_text_input_box",
+   "module": "FluffVN 共享框架 · 通用文本输入框组件 fv_text_input_box",
+   "bytes": 1465,
+   "sha256": "acd6750ab56a0480f63eb6559cb1745bf480ebac9eb514c9f5130ffe339826bb",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_fv_textinput.rpy",
+   "role": "modules.ui_fv_textinput",
+   "module": "FluffVN 共享框架 · 文本逐字 / 打字音 / 语音抑制 / 命名输入口径（单一实现）",
+   "bytes": 9123,
+   "sha256": "0b0078780835d2756fdb27bd9f623720a3220fd27d89b64515bcf47d848f6d13",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_gallery.rpy",
+   "role": "ui.gallery",
+   "module": "CG 画廊",
+   "bytes": 3573,
+   "sha256": "23f2118c6980b6391755b90f77b14b52fd2d076a876c2019178f59f0b099d166",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_glass.rpy",
+   "role": "ui.glass",
+   "module": "磨砂玻璃",
+   "bytes": 2653,
+   "sha256": "4918ad470d950cc0a5399c1875b7e9b3d6eaec72358731fb0260d4fafb5ff7d1",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_guisupport.rpy",
+   "role": "ui.guisupport",
+   "module": "gui 支持钩",
+   "bytes": 758,
+   "sha256": "289c2ebb4f517211fba05876f5267991bac95b2d6b9aaaaf10436a9eb7b9caf0",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_help.rpy",
+   "role": "ui.help",
+   "module": "帮助屏",
+   "bytes": 2189,
+   "sha256": "0b2b9e2f746caa4e2018c226f07409ad3fe5b7d169d19f9921d980871a3e85ff",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_history.rpy",
+   "role": "ui.history",
+   "module": "回溯历史",
+   "bytes": 2316,
+   "sha256": "bb5327a38159dab8cebd0dfb05bc5432d097c2f92a2f7939aa979d8642c52717",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_hud.rpy",
+   "role": "ui.hud",
+   "module": "对白窗/工具栏/确认/提示",
+   "bytes": 15859,
+   "sha256": "97968fbb489416264b626333ea6fa64567a0310b31525083241417002037913a",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_loading.rpy",
+   "role": "ui.loading",
+   "module": "启动序列/加载屏",
+   "bytes": 8086,
+   "sha256": "5cb8716f0e4cf69d221176b24a00bc690677ddfa8dac89ddb942a3be8e7f75f3",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_logo.rpy",
+   "role": "ui.logo",
+   "module": "AlphaMask 流金标题（遮罩/画布走配置）",
+   "bytes": 6371,
+   "sha256": "5da317a97ed61c4a3aed791cb3825a485271ae1e859083e4b998a6a3381e8564",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_mainmenu.rpy",
+   "role": "ui.mainmenu",
+   "module": "主菜单 + 发行区",
+   "bytes": 13263,
+   "sha256": "770f52f6d5ab70b55797cb48a133b018cdebd49979cfe389dce14be1a3d8dd3e",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_menu_scene.rpy",
+   "role": "modules.ui_menu_scene",
+   "module": "FluffVN shared UI · 主菜单场景层（布局锚点 / 背景分层 / 共享按钮）",
+   "bytes": 9179,
+   "sha256": "d7cc21aa565798d16b265f07cf3fa94352a5f99d207f7ac307213cbc653eec6e",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_motion.rpy",
+   "role": "ui.motion",
+   "module": "ATL 动效三参标尺",
+   "bytes": 3500,
+   "sha256": "b88d0ad84b73fc62ea8dbe09af40d94fc7764cfb4f16f48de3aebcfc7d36a0b7",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_name.rpy",
+   "role": "ui.name",
+   "module": "主角命名屏",
+   "bytes": 3177,
+   "sha256": "8954060b88a70e2f87e27e2b30577241fd8dec0d13384081d430dfd6651aaab7",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_p0_opening.rpy",
+   "role": "modules.ui_p0_opening",
+   "module": "FluffVN 共享 · P0 开局三门槛（VN4–VN10 同一实现，差异走 WORK_* 配置）",
+   "bytes": 14214,
+   "sha256": "265302344ec87e3835647f272ab2d8bfc00cf453df44c97831c14b28e1f02943",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_preferences.rpy",
+   "role": "ui.preferences",
+   "module": "设置屏",
+   "bytes": 10546,
+   "sha256": "2193c1bef826784a11f14b476fc8f8801ba09baa437a089291196e1552877b22",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_radius.rpy",
+   "role": "ui.radius",
+   "module": "圆角规格",
+   "bytes": 1876,
+   "sha256": "412fde25f6c98124e26e1f49552e7b8ed1ee1d48b166bde2773a2c4a4e1ed388",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_saveload.rpy",
+   "role": "ui.saveload",
+   "module": "存档/读档",
+   "bytes": 8164,
+   "sha256": "9664ccab7bdc0c32d98a22c47040286077898fdebe49107d05ca8a9a45dddc40",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_settings_skin.rpy",
+   "role": "ui.settings_skin",
+   "module": "设置皮肤",
+   "bytes": 3232,
+   "sha256": "4b773466c04475ca66caa833e961dd3056f0256590f75ece4379b73f13082522",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_shell.rpy",
+   "role": "ui.shell",
+   "module": "游戏菜单壳层",
+   "bytes": 11020,
+   "sha256": "ec516fbeb91ad836445da1d18f46f025fbb3d82ab506dcf84976edb4a725cf78",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_stage.rpy",
+   "role": "ui.stage",
+   "module": "角色演出舞台层",
+   "bytes": 19236,
+   "sha256": "56a26c0e30e40bb3aa2fdd70b1aa18c713473fffa7b860d07d5fdcfb9d7d625f",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_theme.rpy",
+   "role": "ui.theme",
+   "module": "主题样式/帧图/常用按钮四态",
+   "bytes": 6728,
+   "sha256": "aa98f201e2f462b913fdf909a8924866892086f7fe3e2c82602100dea04cae32",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_type_sound.rpy",
+   "role": "modules.ui_type_sound",
+   "module": "FluffVN 共享 UI 层 · 逐字打字音引擎（VN4–VN10 复用）",
+   "bytes": 10391,
+   "sha256": "8d3091b4b6e37c21f9a0c1acd88cc55505250a2477efa9a8cf2597091c282e39",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "modules/ui_typing.rpy",
+   "role": "ui.typing",
+   "module": "逐字回调",
+   "bytes": 1141,
+   "sha256": "986b87c25b1e044a3c00559441b5aa80fb80920947caeeab5bcd1f1e007e5ed6",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/00_work_config.rpy",
+   "role": "work.work_config",
+   "module": "遗嘱第七页 · 作品配置（本工程唯一允许手写的文件）",
+   "bytes": 7800,
+   "sha256": "5c5c53b36fe678fa68b45c6202258dc1839f0b3ef8a487ef018967190b7696d6",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/07_work_cg_effects.rpy",
+   "role": "work.work_cg_effects",
+   "module": "VN9 · CG 转场效果表（工作层数据，数据驱动；Gen2 换素材按同表替换，不改调用点）",
+   "bytes": 10485,
+   "sha256": "ef471df6274125c930cf5e10f182da7ecf2241c67804bd61cbcaf9336d52f97c",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/cg_vn9_mount.rpy",
+   "role": "work.cg_vn9_mount",
+   "module": "VN9《遗嘱第七页》CG 模板层（2026-12-04 叙事闸门复制 VN4/VN5/VN8 同构落地）",
+   "bytes": 12640,
+   "sha256": "f3163d9fc4325a6215c01548d533024897b1cba8a1f9f00eff91b5a009b3765b",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/characters_vn9.rpy",
+   "role": "work.characters_vn9",
+   "module": "立绘六表情：neutral / angry / confident / sad / surprised / serious",
+   "bytes": 3690,
+   "sha256": "32882134121b9987a561918f81f92120231b52d9cf159feb702474b5c7e10e98",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/characters_vn9_minor.rpy",
+   "role": "work.characters_vn9_minor",
+   "module": "AUTO-GENERATED by vn9_say_convert.py · 次要说话人 Character 注册（可整体回滚）。",
+   "bytes": 162,
+   "sha256": "b4cd90830fc352daace3cdfb00934c92831a56e89c38444e5e28b52593a9bb6e",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/characters_vn9_preload.rpy",
+   "role": "work.characters_vn9_preload",
+   "module": "立绘预加载",
+   "bytes": 2751,
+   "sha256": "2a1793d5bd4df0cb9d24f3d4ac50920f2138985a97dbd1e2ba31297ca8b665b1",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/characters_vn9_register.rpy",
+   "role": "work.characters_vn9_register",
+   "module": "角色定义（显示名 ↔ 立绘 tag）",
+   "bytes": 642,
+   "sha256": "392b7d664af79c142dcadf61dbd49d695efe3a89b2a7bea811644fbfc9479052",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/vn9_brand.rpy",
+   "role": "work.vn9_brand",
+   "module": "品牌覆盖已并入 framework/modules/ui_logo.rpy（按字形包围盒居中，顶边/限高走作品配置）。",
+   "bytes": 226,
+   "sha256": "f0eae8b4756eeee10068fee9afd068042d7c0f9124b6ff6f50b8ea3aad3ac305",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/vn9_cg_audit.rpy",
+   "role": "work.vn9_cg_audit",
+   "module": "VN9 CG 对齐审计表（工作层，本工程手写；不进入共享引擎真源）。",
+   "bytes": 18592,
+   "sha256": "066ae7b3b0f681a160c3639ee7c7eefab6e020513a17a06d4e098fe71e469121",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/vn9_gallery_unlock.rpy",
+   "role": "work.vn9_gallery_unlock",
+   "module": "VN9 Alpha 评审包：CG 鉴赏 28 槽位全部置为已解锁，便于验收时逐张浏览。",
+   "bytes": 640,
+   "sha256": "5d5267b9e5f648cd3bb59beaa0940b3fce2572ff1f4476ddd7be6f41884040a3",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/vn9_skin.rpy",
+   "role": "work.vn9_skin",
+   "module": "VN9 主题皮肤覆盖（作品级，晚于引擎模块加载）",
+   "bytes": 4628,
+   "sha256": "2de6d41069351888e0e3254d7a8595c8b8d79d81d89ab1d194c632fb407207b5",
+   "loaded_by": "renpy 自动递归加载"
+  },
+  {
+   "path": "work/work_voice_vn9.rpy",
+   "role": "work.work_voice_vn9",
+   "module": "VN9_遗嘱第七页 · 配音最小播放层（2026-12-07）",
+   "bytes": 11696,
+   "sha256": "945115d2f37caedd1851d754161c7ca961dd67f5c74de8135fd786846805395c",
+   "loaded_by": "renpy 自动递归加载"
+  }
+ ]
+}

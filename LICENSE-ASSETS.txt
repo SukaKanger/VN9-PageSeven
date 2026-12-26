@@ -1,0 +1,47 @@
+# LICENSE-ASSETS — 素材与第三方组件许可清单
+
+> 原创代码与原创内容（剧情、设定、界面文案、原创美术、原创音频）采用 MIT
+> License，Copyright (c) 2026 SukaKanger；第三方组件保留各自许可，逐项列明。
+> 本文件只列**第三方组件与外部素材**，各自保留原许可。
+
+## 1. 运行时与引擎
+
+| 组件 | 许可 | 说明 |
+|---|---|---|
+| Ren'Py 8.5.x（含 Ren'Py 运行时、Pygame_SDL2 等） | MIT（引擎本体）/ 其捆绑组件各自许可（部分 LGPL） | 仅作运行时底座，未修改引擎源码 |
+| Python 3.12（Ren'Py 内置） | PSF License | 随 Ren'Py 分发 |
+
+## 2. 字体
+
+| 字体 | 许可 | 来源 |
+|---|---|---|
+| Noto Serif CJK SC（Bold/Light/Regular） | SIL Open Font License 1.1 | Google / Adobe |
+| Source Han Sans Lite | SIL Open Font License 1.1 | Adobe |
+
+OFL 原文见 `game/fonts/OFL-NotoSerifCJK.txt`。
+
+## 3. 音乐与音效（第三方素材）
+
+| 类别 | 许可 | 台账 |
+|---|---|---|
+| BGM（5 槽位，来自第三方 CC0 音乐库） | CC0 1.0（第三方素材自身许可） | `docs/audio_license_ledger.md`、`qa/音乐授权台账_VN9_20261130.csv` |
+| UI 音效（点击/翻页等） | CC0 1.0（第三方素材自身许可） | 随工程 `game/audio/ui` |
+| 剧情音效占位 | CC0 1.0（第三方素材自身许可） | 随工程 `game/audio/sfx` |
+
+> 以上 CC0 仅指第三方音乐/音效素材自身的许可，不代表本项目本体采用 CC0；
+> 项目本体原创部分的许可以根目录 LICENSE（MIT）为准。
+
+## 4. 原创图像
+
+| 类别 | 许可 | 说明 |
+|---|---|---|
+| 背景（现有入库） | 本项目原创，MIT License，Copyright (c) 2026 SukaKanger | 生成/绘制素材，原图另存工程外 |
+| 立绘（表情差分） | 本项目原创，MIT License，Copyright (c) 2026 SukaKanger | 2048×2048 源图另存工程外 |
+| UI 控件与装饰 | 本项目原创，MIT License，Copyright (c) 2026 SukaKanger | — |
+| CG 占位图 | 本项目原创，MIT License，Copyright (c) 2026 SukaKanger | 地基期占位，编号 + 待补 |
+
+## 5. 免责声明口径
+
+游戏内关于页与免责声明均读本工程框架层常量，口径与根目录 LICENSE 一致：
+原创部分 MIT License，Copyright (c) 2026 SukaKanger；第三方组件按各自许可。
+见 `game/framework/modules/ui_about.rpy` 与 `game/framework/modules/ui_disclaimer.rpy`。

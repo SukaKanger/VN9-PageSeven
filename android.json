@@ -1,0 +1,27 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u9057\u5631\u7b2c\u4e03\u9875 \u00b7 The Seventh Clause",
+    "include_pil": false,
+    "include_sqlite": false,
+    "key_alias": "theseventhclause",
+    "key_password": "__PENDING__",
+    "keystore": "D:/Desktop/JAVAKS/sukavn-key/TheSeventhClause-key.jks",
+    "keystore_password": "__PENDING__",
+    "layout": null,
+    "name": "\u9057\u5631\u7b2c\u4e03\u9875 \u00b7 The Seventh Clause",
+    "numeric_version": 12802,
+    "orientation": "sensorLandscape",
+    "package": "com.sukakanger.seventh_clause",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": false,
+    "version": "1.28.2-5-beta"
+}
